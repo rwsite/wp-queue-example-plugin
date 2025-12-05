@@ -1,0 +1,334 @@
+# WP-Queue Demo Russian Translation
+# Copyright (C) 2024 Aleksei Tikhomirov
+# This file is distributed under the same license as the WP-Queue Demo plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WP-Queue Demo 1.0.0\n"
+"Report-Msgid-Bugs-To: admin@rwsite.ru\n"
+"POT-Creation-Date: 2024-12-05 12:00+0300\n"
+"PO-Revision-Date: 2024-12-05 12:00+0300\n"
+"Last-Translator: Aleksei Tikhomirov <admin@rwsite.ru>\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.4\n"
+
+#: admin-page.php
+msgid "Recent Activity"
+msgstr "Последняя активность"
+
+#: admin-page.php
+msgid "Waiting for job activity..."
+msgstr "Ожидание активности задач..."
+
+#: admin-page.php
+msgid "Refresh Logs"
+msgstr "Обновить логи"
+
+#: admin-page.php
+msgid "Why WP-Queue?"
+msgstr "Почему WP-Queue?"
+
+#: admin-page.php
+msgid "Performance"
+msgstr "Производительность"
+
+#: admin-page.php
+msgid "Heavy tasks run in the background without blocking user requests. Your site stays fast while processing thousands of items."
+msgstr "Тяжёлые задачи выполняются в фоне, не блокируя запросы пользователей. Сайт остаётся быстрым при обработке тысяч элементов."
+
+#: admin-page.php
+msgid "Reliability"
+msgstr "Надёжность"
+
+#: admin-page.php
+msgid "Automatic retries on failure, exponential backoff, and detailed logging ensure no job is lost."
+msgstr "Автоматические повторы при ошибках, экспоненциальная задержка и детальное логирование гарантируют, что ни одна задача не потеряется."
+
+#: admin-page.php
+msgid "Scheduling"
+msgstr "Планирование"
+
+#: admin-page.php
+msgid "Schedule recurring tasks with PHP attributes. No manual cron setup required."
+msgstr "Планируйте повторяющиеся задачи с помощью PHP-атрибутов. Ручная настройка cron не требуется."
+
+#: admin-page.php
+msgid "Simplicity"
+msgstr "Простота"
+
+#: admin-page.php
+msgid "Laravel-inspired API. Just create a Job class and dispatch it. WP-Queue handles the rest."
+msgstr "API в стиле Laravel. Просто создайте класс Job и отправьте его. WP-Queue сделает остальное."
+
+#: admin-page.php
+msgid "Real-World Use Cases"
+msgstr "Реальные сценарии использования"
+
+#: admin-page.php
+msgid "Email & Notifications"
+msgstr "Email и уведомления"
+
+#: admin-page.php
+msgid "Bulk email campaigns (newsletters, promotions)"
+msgstr "Массовые email-рассылки (новости, акции)"
+
+#: admin-page.php
+msgid "Order confirmation emails"
+msgstr "Письма с подтверждением заказа"
+
+#: admin-page.php
+msgid "Password reset notifications"
+msgstr "Уведомления о сбросе пароля"
+
+#: admin-page.php
+msgid "Push notifications to mobile apps"
+msgstr "Push-уведомления в мобильные приложения"
+
+#: admin-page.php
+msgid "SMS alerts for critical events"
+msgstr "SMS-оповещения о критических событиях"
+
+#: admin-page.php
+msgid "E-Commerce"
+msgstr "Электронная коммерция"
+
+#: admin-page.php
+msgid "Product import from CSV/XML/API"
+msgstr "Импорт товаров из CSV/XML/API"
+
+#: admin-page.php
+msgid "Inventory sync with ERP systems"
+msgstr "Синхронизация остатков с ERP-системами"
+
+#: admin-page.php
+msgid "Price updates from suppliers"
+msgstr "Обновление цен от поставщиков"
+
+#: admin-page.php
+msgid "Order export to fulfillment services"
+msgstr "Экспорт заказов в службы доставки"
+
+#: admin-page.php
+msgid "Abandoned cart recovery emails"
+msgstr "Письма о брошенных корзинах"
+
+#: admin-page.php
+msgid "Media Processing"
+msgstr "Обработка медиа"
+
+#: admin-page.php
+msgid "Image optimization and compression"
+msgstr "Оптимизация и сжатие изображений"
+
+#: admin-page.php
+msgid "Video transcoding"
+msgstr "Перекодирование видео"
+
+#: admin-page.php
+msgid "PDF generation (invoices, reports)"
+msgstr "Генерация PDF (счета, отчёты)"
+
+#: admin-page.php
+msgid "Thumbnail regeneration"
+msgstr "Перегенерация миниатюр"
+
+#: admin-page.php
+msgid "Watermark application"
+msgstr "Наложение водяных знаков"
+
+#: admin-page.php
+msgid "API Integrations"
+msgstr "Интеграции с API"
+
+#: admin-page.php
+msgid "CRM synchronization (Salesforce, HubSpot)"
+msgstr "Синхронизация с CRM (Salesforce, HubSpot)"
+
+#: admin-page.php
+msgid "Payment gateway webhooks"
+msgstr "Вебхуки платёжных систем"
+
+#: admin-page.php
+msgid "Social media posting"
+msgstr "Публикация в соцсетях"
+
+#: admin-page.php
+msgid "Analytics data export"
+msgstr "Экспорт данных аналитики"
+
+#: admin-page.php
+msgid "Third-party API rate limiting"
+msgstr "Ограничение частоты запросов к API"
+
+#: admin-page.php
+msgid "Maintenance Tasks"
+msgstr "Задачи обслуживания"
+
+#: admin-page.php
+msgid "Database cleanup and optimization"
+msgstr "Очистка и оптимизация базы данных"
+
+#: admin-page.php
+msgid "Log rotation and archiving"
+msgstr "Ротация и архивирование логов"
+
+#: admin-page.php
+msgid "Cache warming after deployment"
+msgstr "Прогрев кэша после деплоя"
+
+#: admin-page.php
+msgid "Sitemap regeneration"
+msgstr "Перегенерация карты сайта"
+
+#: admin-page.php
+msgid "Expired content cleanup"
+msgstr "Удаление устаревшего контента"
+
+#: admin-page.php
+msgid "Reports & Analytics"
+msgstr "Отчёты и аналитика"
+
+#: admin-page.php
+msgid "Daily/weekly sales reports"
+msgstr "Ежедневные/еженедельные отчёты о продажах"
+
+#: admin-page.php
+msgid "User activity summaries"
+msgstr "Сводки активности пользователей"
+
+#: admin-page.php
+msgid "SEO audit reports"
+msgstr "SEO-аудит отчёты"
+
+#: admin-page.php
+msgid "Performance monitoring alerts"
+msgstr "Оповещения мониторинга производительности"
+
+#: admin-page.php
+msgid "Inventory level warnings"
+msgstr "Предупреждения об уровне запасов"
+
+#: admin-page.php
+msgid "Why WP-Queue is Better"
+msgstr "Почему WP-Queue лучше"
+
+#: admin-page.php
+msgid "Feature"
+msgstr "Функция"
+
+#: admin-page.php
+msgid "WP-Queue"
+msgstr "WP-Queue"
+
+#: admin-page.php
+msgid "WP-Cron Only"
+msgstr "Только WP-Cron"
+
+#: admin-page.php
+msgid "Action Scheduler"
+msgstr "Action Scheduler"
+
+#: admin-page.php
+msgid "Modern PHP (8.3+)"
+msgstr "Современный PHP (8.3+)"
+
+#: admin-page.php
+msgid "PHP 7.0+"
+msgstr "PHP 7.0+"
+
+#: admin-page.php
+msgid "PHP Attributes"
+msgstr "PHP-атрибуты"
+
+#: admin-page.php
+msgid "Typed Properties"
+msgstr "Типизированные свойства"
+
+#: admin-page.php
+msgid "Job Chaining"
+msgstr "Цепочки задач"
+
+#: admin-page.php
+msgid "Manual"
+msgstr "Вручную"
+
+#: admin-page.php
+msgid "Exponential Backoff"
+msgstr "Экспоненциальная задержка"
+
+#: admin-page.php
+msgid "Limited"
+msgstr "Ограничено"
+
+#: admin-page.php
+msgid "Multiple Queues"
+msgstr "Множественные очереди"
+
+#: admin-page.php
+msgid "Laravel-like API"
+msgstr "API в стиле Laravel"
+
+#: admin-page.php
+msgid "Admin Dashboard"
+msgstr "Панель администратора"
+
+#: admin-page.php
+msgid "WP-CLI Support"
+msgstr "Поддержка WP-CLI"
+
+#: admin-page.php
+msgid "Quick Start Example"
+msgstr "Быстрый старт"
+
+#: admin-page.php
+msgid "Create a Job class"
+msgstr "Создайте класс Job"
+
+#: admin-page.php
+msgid "Dispatch the job"
+msgstr "Отправьте задачу"
+
+#: admin-page.php
+msgid "Or with delay"
+msgstr "Или с задержкой"
+
+#: admin-page.php
+msgid "Interactive demo showcasing WP-Queue capabilities with real-world examples."
+msgstr "Интерактивная демонстрация возможностей WP-Queue с реальными примерами."
+
+#: admin-page.php
+msgid "Queue Only"
+msgstr "Только очередь"
+
+#: admin-page.php
+msgid "manual dispatch"
+msgstr "ручной запуск"
+
+#: admin-page.php
+msgid "Cron Only"
+msgstr "Только Cron"
+
+#: admin-page.php
+msgid "scheduled execution"
+msgstr "выполнение по расписанию"
+
+#: admin-page.php
+msgid "Mixed"
+msgstr "Смешанный"
+
+#: admin-page.php
+msgid "cron triggers queue jobs"
+msgstr "cron запускает задачи очереди"
+
+#: admin-page.php
+msgid "Tip:"
+msgstr "Совет:"
+
+#: admin-page.php
+msgid "Jobs are processed by WP-Cron every minute. Chained jobs (like Chained Processing) create new jobs automatically. Use \"Unschedule\" to stop recurring cron jobs."
+msgstr "Задачи обрабатываются WP-Cron каждую минуту. Цепочечные задачи (как Chained Processing) автоматически создают новые задачи. Используйте «Отменить расписание» для остановки повторяющихся cron-задач."

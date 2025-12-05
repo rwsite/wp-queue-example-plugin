@@ -1,0 +1,1158 @@
+/* WP-Queue Demo Page Styles - Vintage/Retro Cozy Style */
+
+/* ========================================
+   CSS Variables - Warm Color Palette
+   ======================================== */
+:root {
+    /* Warm base colors */
+    --vintage-cream: #faf6f0;
+    --vintage-paper: #f5efe6;
+    --vintage-parchment: #ebe3d5;
+    --vintage-tan: #d4c4a8;
+    --vintage-brown: #8b7355;
+    --vintage-dark-brown: #5c4a32;
+    --vintage-sepia: #704214;
+
+    /* Accent colors - muted/warm versions */
+    --vintage-green: #7a9e7e;
+    --vintage-green-dark: #5a7a5e;
+    --vintage-blue: #6b8fa3;
+    --vintage-blue-dark: #4a6d7f;
+    --vintage-orange: #c4956a;
+    --vintage-orange-dark: #a67a4f;
+    --vintage-purple: #9b8aa3;
+    --vintage-purple-dark: #7a6983;
+    --vintage-teal: #6a9b96;
+    --vintage-teal-dark: #4a7b76;
+    --vintage-indigo: #7b7fa3;
+    --vintage-indigo-dark: #5b5f83;
+    --vintage-pink: #c49b9b;
+    --vintage-pink-dark: #a47b7b;
+    --vintage-red: #b87070;
+    --vintage-red-dark: #985050;
+
+    /* Typography */
+    --font-serif: 'Georgia', 'Times New Roman', serif;
+    --font-mono: 'Courier New', 'Lucida Console', monospace;
+
+    /* Shadows */
+    --shadow-soft: 0 2px 8px rgba(92, 74, 50, 0.15);
+    --shadow-medium: 0 4px 12px rgba(92, 74, 50, 0.2);
+    --shadow-inset: inset 0 2px 4px rgba(92, 74, 50, 0.1);
+}
+
+/* ========================================
+   Page Background with Paper Texture
+   ======================================== */
+.wrap {
+    background:
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E"),
+        linear-gradient(180deg, var(--vintage-cream) 0%, var(--vintage-paper) 100%);
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.wrap>h1 {
+    font-family: var(--font-serif);
+    color: var(--vintage-dark-brown);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.8);
+    border-bottom: 3px double var(--vintage-tan);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+/* ========================================
+   Notice Box - Vintage Style
+   ======================================== */
+.wp-queue-demo-notice {
+    background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%),
+        var(--vintage-parchment);
+    border: 2px solid var(--vintage-tan);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin: 20px 0;
+    color: var(--vintage-dark-brown);
+    font-family: var(--font-serif);
+    box-shadow: var(--shadow-soft), var(--shadow-inset);
+    position: relative;
+}
+
+.wp-queue-demo-notice::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: 20px;
+    background: var(--vintage-paper);
+    padding: 0 8px;
+    font-size: 18px;
+}
+
+.wp-queue-demo-notice p {
+    margin: 0 0 8px 0;
+    line-height: 1.6;
+}
+
+.wp-queue-demo-notice p:last-child {
+    margin-bottom: 0;
+}
+
+.wp-queue-demo-notice .wp-queue-demo-tip {
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: rgba(122, 158, 126, 0.15);
+    border-left: 3px solid var(--vintage-green);
+    border-radius: 0 6px 6px 0;
+    font-size: 13px;
+    font-style: normal;
+}
+
+/* ========================================
+   Tabs Navigation
+   ======================================== */
+.wp-queue-demo-tabs {
+    margin: 20px 0 0 0;
+    border-bottom: 2px solid var(--vintage-tan);
+}
+
+.wp-queue-demo-tabs .nav-tab {
+    font-family: var(--font-serif);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--vintage-brown);
+    background: var(--vintage-parchment);
+    border: 1px solid var(--vintage-tan);
+    border-bottom: none;
+    padding: 10px 20px;
+    margin-right: 4px;
+    border-radius: 8px 8px 0 0;
+    transition: all 0.2s ease;
+}
+
+.wp-queue-demo-tabs .nav-tab:hover {
+    background: var(--vintage-cream);
+    color: var(--vintage-dark-brown);
+}
+
+.wp-queue-demo-tabs .nav-tab-active {
+    background: var(--vintage-cream);
+    color: var(--vintage-dark-brown);
+    border-bottom: 2px solid var(--vintage-cream);
+    margin-bottom: -2px;
+}
+
+.wp-queue-demo-tabs .tab-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    margin-left: 8px;
+    padding: 0 6px;
+    font-size: 11px;
+    font-family: var(--font-mono);
+    background: var(--vintage-tan);
+    color: var(--vintage-dark-brown);
+    border-radius: 10px;
+}
+
+.wp-queue-demo-tabs .nav-tab-active .tab-count {
+    background: var(--vintage-green);
+    color: white;
+}
+
+/* Tab Content */
+.wp-queue-demo-tab-content {
+    background: var(--vintage-cream);
+    border: 1px solid var(--vintage-tan);
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.wp-queue-demo-tab-content .tab-description {
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: var(--vintage-brown);
+    margin: 0 0 20px 0;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed var(--vintage-tan);
+}
+
+/* ========================================
+   Card Grid
+   ======================================== */
+.wp-queue-demo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin: 10px 0;
+}
+
+/* ========================================
+   Card Base - Vintage Paper Look
+   ======================================== */
+.wp-queue-demo-card {
+    background:
+        url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence baseFrequency='0.8' numOctaves='4' type='fractalNoise'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='0.02'/%3E%3C/svg%3E"),
+        linear-gradient(180deg, #ffffff 0%, var(--vintage-cream) 100%);
+    border: 1px solid var(--vintage-tan);
+    border-radius: 12px;
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.wp-queue-demo-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg,
+            var(--vintage-brown) 0%,
+            var(--vintage-tan) 50%,
+            var(--vintage-brown) 100%);
+    opacity: 0.6;
+}
+
+.wp-queue-demo-card:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   Card Header - Colored Ribbon Style
+   ======================================== */
+.wp-queue-demo-card-header {
+    padding: 16px 20px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 100%);
+    border-bottom: 1px solid rgba(139, 115, 85, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+/* Card color variants */
+.wp-queue-demo-card.green .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(122, 158, 126, 0.25) 0%, rgba(122, 158, 126, 0.1) 100%);
+    border-bottom-color: var(--vintage-green);
+}
+
+.wp-queue-demo-card.blue .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(107, 143, 163, 0.25) 0%, rgba(107, 143, 163, 0.1) 100%);
+    border-bottom-color: var(--vintage-blue);
+}
+
+.wp-queue-demo-card.orange .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(196, 149, 106, 0.25) 0%, rgba(196, 149, 106, 0.1) 100%);
+    border-bottom-color: var(--vintage-orange);
+}
+
+.wp-queue-demo-card.purple .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(155, 138, 163, 0.25) 0%, rgba(155, 138, 163, 0.1) 100%);
+    border-bottom-color: var(--vintage-purple);
+}
+
+.wp-queue-demo-card.teal .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(106, 155, 150, 0.25) 0%, rgba(106, 155, 150, 0.1) 100%);
+    border-bottom-color: var(--vintage-teal);
+}
+
+.wp-queue-demo-card.indigo .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(123, 127, 163, 0.25) 0%, rgba(123, 127, 163, 0.1) 100%);
+    border-bottom-color: var(--vintage-indigo);
+}
+
+.wp-queue-demo-card.pink .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(196, 155, 155, 0.25) 0%, rgba(196, 155, 155, 0.1) 100%);
+    border-bottom-color: var(--vintage-pink);
+}
+
+.wp-queue-demo-card.red .wp-queue-demo-card-header {
+    background: linear-gradient(135deg, rgba(184, 112, 112, 0.25) 0%, rgba(184, 112, 112, 0.1) 100%);
+    border-bottom-color: var(--vintage-red);
+}
+
+.wp-queue-demo-card-header h3 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--vintage-dark-brown);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Card icons */
+.wp-queue-demo-card-header h3::before {
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+.wp-queue-demo-card.green .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+.wp-queue-demo-card.blue .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+.wp-queue-demo-card.orange .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+.wp-queue-demo-card.purple .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+.wp-queue-demo-card.teal .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+.wp-queue-demo-card.indigo .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+.wp-queue-demo-card.pink .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+.wp-queue-demo-card.red .wp-queue-demo-card-header h3::before {
+    content: '';
+}
+
+/* ========================================
+   Complexity Badge - Vintage Label
+   ======================================== */
+.wp-queue-demo-complexity {
+    background: var(--vintage-paper);
+    border: 1px solid var(--vintage-tan);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--vintage-brown);
+    box-shadow: var(--shadow-inset);
+    position: relative;
+    transform: rotate(-2deg);
+}
+
+.wp-queue-demo-complexity::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border: 1px dashed var(--vintage-tan);
+    border-radius: 22px;
+    opacity: 0.5;
+}
+
+/* ========================================
+   Card Body
+   ======================================== */
+.wp-queue-demo-card-body {
+    padding: 18px 20px;
+    min-height: 90px;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.wp-queue-demo-card-body p {
+    margin: 0 0 12px 0;
+    color: var(--vintage-brown);
+    line-height: 1.6;
+    font-size: 14px;
+    font-family: var(--font-serif);
+}
+
+/* ========================================
+   Status Indicator - Vintage Tags
+   ======================================== */
+.wp-queue-demo-status {
+    margin-top: 10px;
+}
+
+.status-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid;
+    position: relative;
+}
+
+.status-indicator::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.status-indicator.idle {
+    background: var(--vintage-parchment);
+    color: var(--vintage-brown);
+    border-color: var(--vintage-tan);
+}
+
+.status-indicator.idle::before {
+    background: var(--vintage-tan);
+}
+
+.status-indicator.queued {
+    background: linear-gradient(135deg, #e8e4f0 0%, #d8d4e0 100%);
+    color: var(--vintage-indigo-dark);
+    border-color: var(--vintage-indigo);
+}
+
+.status-indicator.queued::before {
+    background: var(--vintage-indigo);
+    animation: blink 1.5s ease-in-out infinite;
+}
+
+.status-indicator.scheduled {
+    background: linear-gradient(135deg, #e8f0e8 0%, #d8e8d8 100%);
+    color: var(--vintage-green-dark);
+    border-color: var(--vintage-green);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.status-indicator.scheduled::before {
+    background: var(--vintage-green);
+    animation: pulse-dot 2s ease-in-out infinite;
+}
+
+.status-indicator .next-run {
+    font-size: 10px;
+    opacity: 0.8;
+    margin-left: 14px;
+}
+
+.status-indicator.running {
+    background: linear-gradient(135deg, #fff8e8 0%, #f5e8d0 100%);
+    color: var(--vintage-orange-dark);
+    border-color: var(--vintage-orange);
+}
+
+.status-indicator.running::before {
+    background: var(--vintage-orange);
+    animation: pulse-dot 1s ease-in-out infinite;
+}
+
+.status-indicator.completed {
+    background: linear-gradient(135deg, #e8f0e8 0%, #d8e8d8 100%);
+    color: var(--vintage-green-dark);
+    border-color: var(--vintage-green);
+}
+
+.status-indicator.completed::before {
+    background: var(--vintage-green);
+}
+
+.status-indicator.failed {
+    background: linear-gradient(135deg, #f8e8e8 0%, #f0d8d8 100%);
+    color: var(--vintage-red-dark);
+    border-color: var(--vintage-red);
+}
+
+.status-indicator.failed::before {
+    background: var(--vintage-red);
+}
+
+@keyframes pulse-dot {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}
+
+/* ========================================
+   Schedule Info
+   ======================================== */
+.wp-queue-demo-schedule-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: rgba(139, 115, 85, 0.08);
+    border-radius: 6px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+}
+
+.wp-queue-demo-schedule-info .schedule-label {
+    color: var(--vintage-brown);
+    opacity: 0.8;
+}
+
+.wp-queue-demo-schedule-info .schedule-value {
+    color: var(--vintage-dark-brown);
+    font-weight: 600;
+}
+
+/* ========================================
+   Card Footer
+   ======================================== */
+.wp-queue-demo-card-footer {
+    padding: 16px 20px;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(212, 196, 168, 0.15) 100%),
+        var(--vintage-cream);
+    border-top: 1px solid rgba(139, 115, 85, 0.15);
+}
+
+/* Cron Controls */
+.wp-queue-demo-cron-controls {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.wp-queue-demo-cron-controls .wp-queue-demo-run-btn {
+    flex: 1;
+    min-width: 80px;
+}
+
+/* ========================================
+   Buttons - Anthropic-like minimal style
+   ======================================== */
+.wp-queue-demo-run-btn {
+    width: 100%;
+    padding: 12px 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+    color: #1f2933;
+    background: #f5efe6;
+    border-radius: 999px;
+    border: 1px solid rgba(31, 41, 51, 0.12);
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    cursor: pointer;
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease, border-color 0.15s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.wp-queue-demo-run-btn::before {
+    content: '';
+}
+
+.wp-queue-demo-run-btn:hover {
+    background: #ebe3d5;
+    border-color: rgba(31, 41, 51, 0.18);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+    transform: translateY(-1px);
+}
+
+.wp-queue-demo-run-btn:active {
+    background: #e0d4c0;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.16) inset;
+    transform: translateY(0);
+}
+
+.wp-queue-demo-run-btn:focus-visible {
+    outline: 2px solid #f97316;
+    outline-offset: 2px;
+}
+
+.wp-queue-demo-run-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Secondary style for auxiliary actions (e.g. Refresh Logs) */
+.wp-queue-demo-run-btn--secondary {
+    background: #ffffff;
+    border-color: rgba(31, 41, 51, 0.18);
+}
+
+.wp-queue-demo-run-btn--secondary:hover {
+    background: #f5f5f5;
+}
+
+/* Primary style for main actions */
+.wp-queue-demo-run-btn--primary {
+    background: var(--vintage-green);
+    color: white;
+    border-color: var(--vintage-green-dark);
+}
+
+.wp-queue-demo-run-btn--primary:hover {
+    background: var(--vintage-green-dark);
+}
+
+/* Schedule button style */
+.wp-queue-demo-run-btn--schedule {
+    background: var(--vintage-blue);
+    color: white;
+    border-color: var(--vintage-blue-dark);
+}
+
+.wp-queue-demo-run-btn--schedule:hover {
+    background: var(--vintage-blue-dark);
+}
+
+/* Danger style for destructive actions */
+.wp-queue-demo-run-btn--danger {
+    background: var(--vintage-red);
+    color: white;
+    border-color: var(--vintage-red-dark);
+}
+
+.wp-queue-demo-run-btn--danger:hover {
+    background: var(--vintage-red-dark);
+}
+
+/* Hidden utility class */
+.hidden {
+    display: none !important;
+}
+
+.wp-queue-demo-run-btn.loading::before {
+    content: '';
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+/* ========================================
+   Logs Section - Vintage Typewriter
+   ======================================== */
+.wp-queue-demo-logs {
+    margin-top: 40px;
+    padding: 24px;
+    background:
+        url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence baseFrequency='0.04' numOctaves='5' type='fractalNoise'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)' opacity='0.03'/%3E%3C/svg%3E"),
+        var(--vintage-paper);
+    border: 2px solid var(--vintage-tan);
+    border-radius: 12px;
+    box-shadow: var(--shadow-medium);
+    position: relative;
+}
+
+.wp-queue-demo-logs::before {
+    content: 'Activity Log';
+    position: absolute;
+    top: -14px;
+    left: 24px;
+    background: var(--vintage-paper);
+    padding: 4px 16px;
+    font-family: var(--font-serif);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--vintage-dark-brown);
+    border: 1px solid var(--vintage-tan);
+    border-radius: 4px;
+}
+
+.wp-queue-demo-logs h2 {
+    display: none;
+}
+
+.wp-queue-demo-log-container {
+    background:
+        repeating-linear-gradient(0deg,
+            transparent,
+            transparent 23px,
+            rgba(139, 115, 85, 0.1) 23px,
+            rgba(139, 115, 85, 0.1) 24px),
+        linear-gradient(180deg, #f8f4e8 0%, #f0ebe0 100%);
+    color: var(--vintage-sepia);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    line-height: 24px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--vintage-tan);
+    max-height: 300px;
+    overflow-y: auto;
+    margin: 20px 0 16px 0;
+    box-shadow: var(--shadow-inset);
+}
+
+#demo-logs {
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* Scrollbar styling */
+.wp-queue-demo-log-container::-webkit-scrollbar {
+    width: 10px;
+}
+
+.wp-queue-demo-log-container::-webkit-scrollbar-track {
+    background: var(--vintage-parchment);
+    border-radius: 5px;
+}
+
+.wp-queue-demo-log-container::-webkit-scrollbar-thumb {
+    background: var(--vintage-tan);
+    border-radius: 5px;
+    border: 2px solid var(--vintage-parchment);
+}
+
+.wp-queue-demo-log-container::-webkit-scrollbar-thumb:hover {
+    background: var(--vintage-brown);
+}
+
+/* Refresh button reuses secondary button style; keep only spinner animation */
+#refresh-logs {
+    width: auto;
+    min-width: 160px;
+}
+
+#refresh-logs::before {
+    content: '';
+}
+
+#refresh-logs.refreshing::before {
+    animation: spin 0.5s linear infinite;
+}
+
+/* ========================================
+   Loading Spinner
+   ======================================== */
+.spinner {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid #fff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ========================================
+   Notices - Vintage Style
+   ======================================== */
+.wp-queue-demo-temp-notice {
+    font-family: var(--font-serif);
+    border-radius: 8px !important;
+    border-width: 2px !important;
+}
+
+.wp-queue-demo-temp-notice.notice-success {
+    background: linear-gradient(135deg, #e8f0e8 0%, #d8e8d8 100%) !important;
+    border-color: var(--vintage-green) !important;
+    color: var(--vintage-green-dark) !important;
+}
+
+.wp-queue-demo-temp-notice.notice-error {
+    background: linear-gradient(135deg, #f8e8e8 0%, #f0d8d8 100%) !important;
+    border-color: var(--vintage-red) !important;
+    color: var(--vintage-red-dark) !important;
+}
+
+/* ========================================
+   Animation Classes (JS-triggered)
+   ======================================== */
+
+/* Card running state */
+.wp-queue-demo-card.job-running {
+    box-shadow: var(--shadow-medium), 0 0 0 2px var(--vintage-orange);
+}
+
+.wp-queue-demo-card.job-running::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent 0%, rgba(196, 149, 106, 0.1) 50%, transparent 100%);
+    animation: shimmer 2s infinite;
+    pointer-events: none;
+    border-radius: 12px;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* Card completed state */
+.wp-queue-demo-card.job-completed {
+    animation: success-pulse 0.5s ease-out;
+}
+
+@keyframes success-pulse {
+    0% {
+        box-shadow: var(--shadow-soft), 0 0 0 0 rgba(122, 158, 126, 0.4);
+    }
+
+    50% {
+        box-shadow: var(--shadow-soft), 0 0 0 10px rgba(122, 158, 126, 0);
+    }
+
+    100% {
+        box-shadow: var(--shadow-soft), 0 0 0 0 rgba(122, 158, 126, 0);
+    }
+}
+
+/* Card failed state */
+.wp-queue-demo-card.job-failed {
+    animation: error-shake 0.4s ease-out;
+}
+
+@keyframes error-shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-5px);
+    }
+
+    40% {
+        transform: translateX(5px);
+    }
+
+    60% {
+        transform: translateX(-3px);
+    }
+
+    80% {
+        transform: translateX(3px);
+    }
+}
+
+/* Card dispatched pulse */
+.wp-queue-demo-card.job-dispatched {
+    animation: dispatch-pulse 0.6s ease-out;
+}
+
+@keyframes dispatch-pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Button ripple effect */
+.btn-ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(0);
+    animation: ripple 0.6s ease-out;
+    pointer-events: none;
+    width: 100px;
+    height: 100px;
+    margin-left: -50px;
+    margin-top: -50px;
+}
+
+@keyframes ripple {
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* Log updating effect */
+#demo-logs.log-updating {
+    opacity: 0.5;
+    transition: opacity 0.15s ease;
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+@media (max-width: 768px) {
+    .wp-queue-demo-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .wp-queue-demo-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .wp-queue-demo-card-header h3 {
+        font-size: 15px;
+    }
+
+    .wp-queue-demo-run-btn {
+        font-size: 13px;
+        padding: 10px 16px;
+    }
+
+    .wp-queue-demo-logs {
+        padding: 16px;
+    }
+
+    .wp-queue-demo-log-container {
+        font-size: 11px;
+        padding: 14px;
+    }
+}
+
+/* ========================================
+   Info Section - Why WP-Queue
+   ======================================== */
+.wp-queue-demo-info-section {
+    margin-top: 40px;
+    padding: 30px;
+    background:
+        url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence baseFrequency='0.04' numOctaves='5' type='fractalNoise'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)' opacity='0.03'/%3E%3C/svg%3E"),
+        var(--vintage-cream);
+    border: 2px solid var(--vintage-tan);
+    border-radius: 12px;
+    box-shadow: var(--shadow-medium);
+}
+
+.wp-queue-demo-info-section h2 {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    color: var(--vintage-dark-brown);
+    margin: 0 0 24px 0;
+    padding-bottom: 12px;
+    border-bottom: 2px double var(--vintage-tan);
+}
+
+.wp-queue-demo-info-section h3 {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    color: var(--vintage-dark-brown);
+    margin: 30px 0 16px 0;
+}
+
+/* Info Grid - 4 cards */
+.wp-queue-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.wp-queue-info-card {
+    background: linear-gradient(135deg, #ffffff 0%, var(--vintage-paper) 100%);
+    border: 1px solid var(--vintage-tan);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wp-queue-info-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.wp-queue-info-card h3 {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: var(--vintage-dark-brown);
+    margin: 0 0 10px 0;
+}
+
+.wp-queue-info-card p {
+    font-family: var(--font-serif);
+    font-size: 14px;
+    color: var(--vintage-brown);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Use Cases Grid */
+.wp-queue-use-cases {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.use-case-category {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid var(--vintage-tan);
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.use-case-category h4 {
+    font-family: var(--font-serif);
+    font-size: 15px;
+    color: var(--vintage-dark-brown);
+    margin: 0 0 12px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--vintage-tan);
+}
+
+.use-case-category ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.use-case-category li {
+    font-family: var(--font-serif);
+    font-size: 13px;
+    color: var(--vintage-brown);
+    line-height: 1.8;
+}
+
+/* Comparison Table */
+.wp-queue-comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0 30px 0;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+}
+
+.wp-queue-comparison-table th,
+.wp-queue-comparison-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--vintage-parchment);
+    font-family: var(--font-serif);
+    font-size: 13px;
+}
+
+.wp-queue-comparison-table th {
+    background: var(--vintage-parchment);
+    color: var(--vintage-dark-brown);
+    font-weight: 600;
+}
+
+.wp-queue-comparison-table tr:hover {
+    background: rgba(250, 246, 240, 0.5);
+}
+
+.wp-queue-comparison-table td:first-child {
+    font-weight: 500;
+    color: var(--vintage-dark-brown);
+}
+
+/* Code Example */
+.wp-queue-code-example {
+    background: #2d2d2d;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.wp-queue-code-example h3 {
+    color: #e0e0e0;
+    margin: 0 0 16px 0;
+    font-size: 16px;
+}
+
+.wp-queue-code-example pre {
+    margin: 0;
+    background: transparent;
+    border: none;
+}
+
+.wp-queue-code-example code {
+    font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #a9b7c6;
+    white-space: pre;
+}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+@media print {
+    .wp-queue-demo-card {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+
+    .wp-queue-demo-run-btn,
+    #refresh-logs {
+        display: none;
+    }
+
+    .wp-queue-demo-card::before,
+    .wp-queue-demo-card::after {
+        display: none;
+    }
+}
