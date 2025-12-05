@@ -2,6 +2,8 @@
 
 This is a **standalone demo plugin** that showcases WP-Queue capabilities with real-world examples for blogs and e-commerce. It provides both code examples for developers and an interactive UI for users.
 
+![WP-Queue Demo dashboard](screen.webp)
+
 ## Prerequisites
 
 - **WP-Queue plugin** must be installed and activated
